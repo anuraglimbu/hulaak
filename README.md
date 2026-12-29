@@ -50,6 +50,9 @@ host's network is exposed to the internet.
 - [ ] Delivery status for sent messages (sent, delivered, failed)
 - [ ] Installable web app (PWA) with PIN-protected browser access
 - [ ] One-time pairing for the host and for installed clients
+- [ ] Contact names from the host phone's address book
+- [ ] Configurable notification content per device (full text, sender only, or just "new message")
+- [ ] Alert when the host phone goes offline
 - [ ] Single binary / Docker image for the server
 
 ## Repository layout
@@ -86,7 +89,8 @@ Hulaak handles sensitive messages, including one-time passwords and bank alerts,
 - **Authentication:** a PIN for browser access (with rate limiting and lockout), one-time pairing for the host and installed
   clients, and per-device tokens you can revoke.
 - **Careful logging:** message contents are never written to logs.
-- End-to-end encryption, where the server can't read messages at all, is being considered.
+- **End-to-end encryption is on the roadmap.** The protocol is designed with it in mind from day one, so the server will
+  eventually store only data it can't read.
 
 If you find a security issue, please report it privately rather than opening a public issue (details will follow in `SECURITY.md`).
 
@@ -101,14 +105,39 @@ If you find a security issue, please report it privately rather than opening a p
 
 ## Roadmap
 
+### v0.5: the first usable version
+
 1. Protocol specification
-2. Server: storage, auth, host connection, client API
+2. Server: storage, authentication, host connection, client API
 3. Android host app
 4. Web client (PWA) with push notifications
 5. Self-hosting guide and Docker image
 
-Later ideas: native mobile clients, an optional mode where the host becomes the phone's default SMS app (full two-way sync),
-end-to-end encryption, a USB modem host, and multiple SIMs.
+v0.5 covers messaging end to end: history sync, live updates, replies, delivery status, device pairing with a PIN,
+contact names from the host phone's address book, and an alert when the host goes offline.
+
+### After v0.5
+
+**Privacy and security**
+- End-to-end encryption, so the server only ever stores data it can't read. The protocol reserves room for this from the start,
+  so it can be added without breaking existing setups.
+- Passkey sign-in (fingerprint or screen lock)
+- Documented setups for running Hulaak behind an authentication proxy (Cloudflare Access, Authelia and similar)
+
+**Contacts**
+- Name any number from within Hulaak
+- Use contacts from the device you're reading on (native apps), or import them (contact picker, `.vcf` files)
+- CardDAV sync
+- Contact photos
+
+**Clients and hosts**
+- Native Android and iOS clients
+- Several host phones or SIMs in one Hulaak instance
+- An optional mode where the host app becomes the phone's default SMS app, for full two-way sync of read state and deletions
+- A host for USB LTE modems and single-board computers with a SIM module
+
+**Server**
+- PostgreSQL as an alternative to SQLite
 
 ## Contributing
 
