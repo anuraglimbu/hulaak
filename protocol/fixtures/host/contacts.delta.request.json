@@ -1,0 +1,19 @@
+{
+  "mode": "delta",
+  "contacts": [
+    {
+      "key": "c:381",
+      "name": "Alex D.",
+      "numbers": [
+        {
+          "raw": "202-555-0147",
+          "e164": "+12025550147"
+        }
+      ],
+      "enc": null
+    }
+  ],
+  "removed": [
+    "c:412"
+  ]
+}

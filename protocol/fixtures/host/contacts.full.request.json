@@ -1,0 +1,29 @@
+{
+  "mode": "full",
+  "contacts": [
+    {
+      "key": "c:381",
+      "name": "Alex Doe",
+      "numbers": [
+        {
+          "raw": "202-555-0147",
+          "e164": "+12025550147"
+        }
+      ],
+      "enc": null
+    },
+    {
+      "key": "c:412",
+      "name": "Sam Roe",
+      "numbers": [
+        {
+          "raw": "+1 202 555 0188",
+          "e164": "+12025550188"
+        }
+      ],
+      "enc": null
+    }
+  ],
+  "removed": [],
+  "final": true
+}

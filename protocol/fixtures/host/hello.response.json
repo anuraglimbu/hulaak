@@ -1,0 +1,17 @@
+{
+  "protocol": 0,
+  "host_id": "h_01JH8Z4K2M9Q",
+  "history": {
+    "needed": true,
+    "after_hid": "sms:48100"
+  },
+  "tombstones": [
+    "sms:1022",
+    "sms:1023"
+  ],
+  "config": {
+    "heartbeat_seconds": 900,
+    "history_batch_max": 200,
+    "contacts_sync": true
+  }
+}

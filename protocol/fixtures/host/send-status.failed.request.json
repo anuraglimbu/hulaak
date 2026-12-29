@@ -1,0 +1,10 @@
+{
+  "updates": [
+    {
+      "client_id": "0194f5c3-0a4d-7e21-b6c8-5d1f0e9a3b72",
+      "status": "failed",
+      "at": 1767100120000,
+      "error": "no_service"
+    }
+  ]
+}

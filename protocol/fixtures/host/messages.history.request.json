@@ -1,0 +1,31 @@
+{
+  "mode": "history",
+  "messages": [
+    {
+      "hid": "sms:48100",
+      "sim": 2,
+      "dir": "in",
+      "address": {
+        "raw": "32665",
+        "kind": "short"
+      },
+      "received_at": 1767013600000,
+      "body": "Your data pack has been renewed.",
+      "enc": null
+    },
+    {
+      "hid": "sms:48213",
+      "sim": 1,
+      "dir": "in",
+      "address": {
+        "raw": "MYBANK",
+        "kind": "alnum"
+      },
+      "sent_at": 1767100000000,
+      "received_at": 1767100002000,
+      "body": "Your one-time code is 482193. Do not share it.",
+      "enc": null
+    }
+  ],
+  "final": false
+}

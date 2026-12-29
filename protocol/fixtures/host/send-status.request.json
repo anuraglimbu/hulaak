@@ -1,0 +1,21 @@
+{
+  "updates": [
+    {
+      "client_id": "0194f5c2-7b1e-7cc4-9a51-2f0d4b6e8a10",
+      "status": "dispatched",
+      "at": 1767100085000
+    },
+    {
+      "client_id": "0194f5c2-7b1e-7cc4-9a51-2f0d4b6e8a10",
+      "status": "sent",
+      "at": 1767100090000,
+      "hid": "sms:48216"
+    },
+    {
+      "client_id": "0194f5c2-7b1e-7cc4-9a51-2f0d4b6e8a10",
+      "status": "delivered",
+      "at": 1767100093000,
+      "hid": "sms:48216"
+    }
+  ]
+}

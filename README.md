@@ -24,9 +24,10 @@ running on a server you control.
 
 ```
    ┌──────────────────┐            ┌──────────────────┐            ┌──────────────────┐
-   │       Host       │  outbound  │      Server      │   HTTPS    │     Clients      │
+   │       Host       │ HTTPS POST │      Server      │   HTTPS    │     Clients      │
    │ spare Android    │ ─────────► │ your VPS / home  │ ◄────────► │ web app (PWA),   │
-   │ phone + SIM      │ WebSocket  │ server (Go)      │  + push    │ more later       │
+   │ phone + SIM      │ ◄───────── │ server (Go)      │  + push    │ more later       │
+   │                  │ SSE stream │                  │            │                  │
    └──────────────────┘            └──────────────────┘            └──────────────────┘
      reads & sends SMS               stores conversations            read, reply,
      reports delivery                auth, push, relays sends        start new chats
@@ -37,8 +38,18 @@ running on a server you control.
 - The **server** keeps your conversations, handles login, relays outgoing messages to the host and sends push notifications.
 - The **clients** are what you actually use: an installable web app first, native apps possibly later.
 
-The host only makes outgoing connections to your server. There is no port forwarding, no VPN, and nothing on the
-host's network is exposed to the internet.
+The host only makes outgoing connections to your server. It sends messages with ordinary HTTPS requests and keeps one
+Server-Sent Events stream open to receive commands, such as "send this SMS". There is no port forwarding, no VPN, and nothing
+on the host's network is exposed to the internet. The details are in the [protocol specification](protocol/).
+
+### Built for cheap hardware
+
+Hulaak is designed for the hardware people actually have lying around:
+
+- **Host:** old Android phones, back to Android 5.0, with as little as 1 GB of RAM. The host app is small and light on battery.
+- **Server:** the cheapest VPS you can find, or a Raspberry Pi. The server is a single Go binary with an embedded SQLite
+  database, aiming for around 30 MB of RAM when idle, with ARM builds available.
+- **Clients:** a small web app that stays smooth on budget phones.
 
 ## Planned features
 
@@ -59,7 +70,7 @@ host's network is exposed to the internet.
 
 | Path | What lives there |
 |---|---|
-| [`server/`](server/) | Backend in Go with SQLite: API, live connections, push notifications |
+| [`server/`](server/) | Backend in Go with SQLite: API, live updates, push notifications |
 | [`hosts/android/`](hosts/android/) | Host app for the Android phone that holds the SIM (Kotlin) |
 | [`clients/web/`](clients/web/) | Web client, installable as a PWA |
 | [`protocol/`](protocol/) | Shared specification of the messages exchanged between host, server and clients |
@@ -73,9 +84,10 @@ or a single-board computer with a SIM module.
 
 Not ready yet. The goal is simple self-hosting:
 
-- **Server:** any small Linux machine or VPS. It should run comfortably in well under 100 MB of RAM. Deploy it as one binary or a Docker image
-  behind your reverse proxy of choice (nginx, Caddy, Traefik, Cloudflare and so on).
-- **Host:** an Android phone or tablet with a working SIM, kept on power and Wi-Fi or mobile data.
+- **Server:** any small Linux machine, from a minimal VPS to a Raspberry Pi (amd64, arm64, armv7). Deploy it as one binary
+  or a Docker image behind your reverse proxy of choice (nginx, Caddy, Traefik, Cloudflare and so on). No separate database
+  server is needed.
+- **Host:** an Android 5.0+ phone or tablet with a working SIM, kept on power and Wi-Fi or mobile data. Dual-SIM phones are supported.
 - **Clients:** any modern browser.
 
 A step-by-step guide will land in [`docs/`](docs/) once there's something to run.

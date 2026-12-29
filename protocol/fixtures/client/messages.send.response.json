@@ -1,0 +1,18 @@
+{
+  "message": {
+    "id": "m_01JH8ZC7T5",
+    "conversation_id": "c_01JH8Z9W1R",
+    "sim": 1,
+    "dir": "out",
+    "address": {
+      "raw": "+12025550147",
+      "e164": "+12025550147",
+      "kind": "number"
+    },
+    "body": "On my way",
+    "enc": null,
+    "status": "queued",
+    "client_id": "0194f5c2-7b1e-7cc4-9a51-2f0d4b6e8a10",
+    "created_at": 1767100084000
+  }
+}

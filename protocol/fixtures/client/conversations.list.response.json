@@ -1,0 +1,43 @@
+{
+  "conversations": [
+    {
+      "id": "c_01JH8Z9W1R",
+      "host_id": "h_01JH8Z4K2M9Q",
+      "address": {
+        "raw": "2025550147",
+        "e164": "+12025550147",
+        "kind": "number"
+      },
+      "name": "Alex Doe",
+      "last_message": {
+        "id": "m_01JH8ZC7T5",
+        "dir": "out",
+        "snippet": "On my way",
+        "status": "delivered",
+        "sim": 1,
+        "at": 1767100090000
+      },
+      "unread": 0,
+      "updated_at": 1767100093000
+    },
+    {
+      "id": "c_01JH8Z2Q6N",
+      "host_id": "h_01JH8Z4K2M9Q",
+      "address": {
+        "raw": "MYBANK",
+        "kind": "alnum"
+      },
+      "name": null,
+      "last_message": {
+        "id": "m_01JH8Z3H8P",
+        "dir": "in",
+        "snippet": "Your one-time code is 482193. Do not share it.",
+        "sim": 1,
+        "at": 1767100002000
+      },
+      "unread": 1,
+      "updated_at": 1767100002000
+    }
+  ],
+  "next_cursor": null
+}

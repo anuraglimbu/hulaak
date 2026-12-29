@@ -1,0 +1,40 @@
+{
+  "messages": [
+    {
+      "id": "m_01JH8ZC7T5",
+      "conversation_id": "c_01JH8Z9W1R",
+      "hid": "sms:48216",
+      "sim": 1,
+      "dir": "out",
+      "address": {
+        "raw": "+12025550147",
+        "e164": "+12025550147",
+        "kind": "number"
+      },
+      "sent_at": 1767100090000,
+      "body": "On my way",
+      "enc": null,
+      "status": "delivered",
+      "client_id": "0194f5c2-7b1e-7cc4-9a51-2f0d4b6e8a10",
+      "read": true
+    },
+    {
+      "id": "m_01JH8ZA4X2",
+      "conversation_id": "c_01JH8Z9W1R",
+      "hid": "sms:48215",
+      "sim": 1,
+      "dir": "in",
+      "address": {
+        "raw": "2025550147",
+        "e164": "+12025550147",
+        "kind": "number"
+      },
+      "sent_at": 1767100060000,
+      "received_at": 1767100061000,
+      "body": "Are you coming tonight?",
+      "enc": null,
+      "read": true
+    }
+  ],
+  "next_cursor": "eyJiZWZvcmUiOiJtXzAxSkg4WkE0WDIifQ"
+}

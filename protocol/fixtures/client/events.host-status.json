@@ -1,0 +1,32 @@
+{
+  "id": "5532",
+  "event": "host.status",
+  "data": {
+    "host_id": "h_01JH8Z4K2M9Q",
+    "online": true,
+    "status": {
+      "battery": {
+        "level": 82,
+        "charging": true
+      },
+      "network": {
+        "type": "wifi"
+      },
+      "sims": [
+        {
+          "slot": 1,
+          "state": "ready",
+          "signal": 3,
+          "roaming": false
+        },
+        {
+          "slot": 2,
+          "state": "ready",
+          "signal": 2,
+          "roaming": false
+        }
+      ],
+      "app_version": "0.5.0"
+    }
+  }
+}

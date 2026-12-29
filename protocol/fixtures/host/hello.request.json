@@ -1,0 +1,45 @@
+{
+  "device": {
+    "model": "Example Phone",
+    "android": "11",
+    "app_version": "0.5.0"
+  },
+  "sims": [
+    {
+      "slot": 1,
+      "carrier": "Example Mobile",
+      "country": "us",
+      "number": null
+    },
+    {
+      "slot": 2,
+      "carrier": "Sample Telecom",
+      "country": "us",
+      "number": "+12025550100"
+    }
+  ],
+  "status": {
+    "battery": {
+      "level": 82,
+      "charging": true
+    },
+    "network": {
+      "type": "wifi"
+    },
+    "sims": [
+      {
+        "slot": 1,
+        "state": "ready",
+        "signal": 3,
+        "roaming": false
+      },
+      {
+        "slot": 2,
+        "state": "ready",
+        "signal": 2,
+        "roaming": false
+      }
+    ],
+    "app_version": "0.5.0"
+  }
+}

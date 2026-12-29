@@ -1,0 +1,15 @@
+{
+  "id": "1207",
+  "event": "sms.send",
+  "data": {
+    "client_id": "0194f5c2-7b1e-7cc4-9a51-2f0d4b6e8a10",
+    "sim": 1,
+    "to": {
+      "raw": "+12025550147",
+      "e164": "+12025550147",
+      "kind": "number"
+    },
+    "body": "On my way",
+    "enc": null
+  }
+}

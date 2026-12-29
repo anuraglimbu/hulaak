@@ -1,0 +1,19 @@
+{
+  "mode": "live",
+  "messages": [
+    {
+      "hid": "sms:48215",
+      "sim": 1,
+      "dir": "in",
+      "address": {
+        "raw": "2025550147",
+        "e164": "+12025550147",
+        "kind": "number"
+      },
+      "sent_at": 1767100060000,
+      "received_at": 1767100061000,
+      "body": "Are you coming tonight?",
+      "enc": null
+    }
+  ]
+}
